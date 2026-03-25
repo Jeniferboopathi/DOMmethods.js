@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>DOMTree</title>
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+        #box{
+            border: 2px solid black;
+            padding: 20px;
+            width: 400px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+
+<div id="box">
+    <h2 id="heading">A Heading of the Page</h2>
+    <p id="para">This is a paragraph.</p>
+
+    <button onclick="changeText()">Change Heading</button>
+    <button onclick="changeStyle()">Change Style</button>
+    <button onclick="changeContent()">Change Paragraph</button>
+    <button onclick="changeColorSize()">Color & Font Size</button>
+</div>
+
+<script>
+    //using getElementById
+    function changeText(){
+        document.getElementById("heading").innerText = "Text Changed using getElementById";
+    }
+
+    //change style
+    function changeStyle(){
+        let box = document.getElementById("box");
+        box.style.backgroundColor = "lightblue";
+        box.style.borderRadius = "10px";
+    }
+
+    // content
+    function changeContent(){
+        document.getElementById("para").innerHTML = "Paragraph content has been updated!";
+    }
+
+    //color and font size
+    function changeColorSize(){
+        let para = document.getElementById("para");
+        para.style.color = "red";
+        para.style.fontSize = "20px";
+    }
+</script>
+
+</body>
+</html>
